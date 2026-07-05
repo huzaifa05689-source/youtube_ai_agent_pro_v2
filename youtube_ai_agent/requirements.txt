@@ -1,0 +1,44 @@
+# =========================================================
+# YouTube AI Agent Pro - Requirements
+# =========================================================
+# Version ranges (>=) are used instead of hard pins for most packages so
+# the app keeps working as these libraries ship routine updates, while a
+# floor version guarantees the API surface this codebase relies on.
+# Tested against Python 3.12 - 3.14.
+# =========================================================
+
+# --- UI ----------------------------------------------------------------
+customtkinter>=6.0.0
+darkdetect>=0.8.0
+CTkMessagebox>=2.7
+CTkToolTip>=0.8
+
+# --- AI / APIs -----------------------------------------------------------
+groq>=1.2.0
+google-api-python-client>=2.150.0
+requests>=2.32.3
+
+# --- Core utilities --------------------------------------------------------
+python-dotenv>=1.0.1
+Pillow>=11.0.0
+packaging>=24.1
+
+# --- Packaging -----------------------------------------------------------
+pyinstaller>=6.11.0
+
+# =========================================================
+# OPTIONAL EXTRAS
+# =========================================================
+
+# Voice Input button on the Dashboard. Requires a working microphone.
+# On Windows, PyAudio sometimes needs a prebuilt wheel:
+#   pip install pipwin && pipwin install pyaudio
+SpeechRecognition>=3.10.4
+PyAudio>=0.2.14
+
+# Reserved for the planned AI Video Generation / thumbnail pipeline
+# (see FUTURE FEATURES in README.md). Not imported by the current
+# codebase -- uncomment when that feature is implemented to avoid
+# shipping unused, heavyweight native dependencies in the meantime.
+# moviepy>=2.1.0
+# opencv-python>=4.10.0.84
